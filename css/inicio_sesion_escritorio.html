@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+        }
+
+        div {
+            border: 1px solid black;
+            display: block;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 20px;
+            color: white;
+        }
+
+        input {
+            display: block;
+            margin: 10px auto;
+            width: 85%;
+            padding: 12px;
+            font-size: 18px;
+        }
+
+        .contenedor_general {
+            background-color: #80DEEA;
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        .titulo_texto {
+            margin: 0 auto;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .contenedor_hijo {
+            position: relative;
+            background-color: blue;
+            width: 500px;
+            height: 650px;
+            padding: 40px;
+            text-align: center;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        #contenedor_texto {
+            text-align: center;
+            color: rgb(134, 250, 234);
+            font-size: 45px;
+            text-shadow: 3px 4px 5px rgb(21, 21, 66);
+        }
+
+        #imagen_perfil {
+            position: relative;
+            height: 220px;
+            width: 220px;
+            margin: 0 auto;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 6px solid rgb(25, 223, 196);
+            background-color: white;
+            font-size: 25px;
+        }
+
+        button {
+            margin: 20px 10px;
+            padding: 15px 30px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        h3 {
+            font-size: 30px;
+            color: white;
+        }
+
+        h4 {
+            font-size: 18px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .contenedor_hijo2 {
+            height: 120px;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contenedor_hijo3 {
+            width: 95%;
+            height: 80%;
+            background-color: rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .bloque_inferior {
+            flex: 1;
+            margin-top: 20px;
+            background-color: rgba(255, 255, 255, 0.2);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+       
+    </style>
+</head>
+
+<body> 
+    <div class="contenedor_general">
+        <div class="contenedor_hijo">
+            <div class="contenedor_hijo2">
+                <div class="contenedor_hijo3">
+                    x
+                </div>
+            </div>
+            <div class="bloque_inferior">
+                <div id="imagen_perfil">imagen</div>
+                <h2 id="contenedor_texto" class="titulo_texto">Iniciar Sesion</h2>
+            </div>
+        </div>
+
+        <div class="contenedor_hijo">
+            <h3 class="titulo_texto">Datos de sesion</h3>
+            <div>
+                <label>Usuario:</label>
+                <input type="text">
+                <label>Clave:</label>
+                <input type="password">
+            </div>
+            <div>
+                <button>Iniciar</button>
+                <button>Regresar</button>
+                <h4>Olvido contraseña?</h4>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

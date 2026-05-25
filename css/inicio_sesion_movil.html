@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--informacion que lee el servidor-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Zona de css estilos*/
+        /*Seccion de selectores tipo TAG*/
+
+        div{
+            border: 1px solid black;
+            display: block; /*comportamiento del tag a bloque, todo lo que sea en linea no tiene desplazamiento*/
+        }
+        label{
+            display: block;
+        } 
+        input{
+            display: block;
+            align-content: center;
+            width: 30%;
+
+        }
+        /*seccion de selectores de clase --> repiten*/
+        .contenedor_general{
+            background-color: #80ead3
+        }
+
+        .titulo_texto{
+            margin: 0 auto;
+            padding: 10px;
+            text-align: center;
+        
+        }
+        .contenedor_hijo{
+            position: relative;
+            background-color: blue;
+            width: 80%;
+            margin: 0 auto;
+            margin-bottom: 3%;
+            text-align: center;
+            align-items: center;
+            align-content:center ;
+            align-self:center;
+            vertical-align:middle
+        }
+
+        /*seccion de selectores ID*/
+        #contenedor_texto{
+            text-align: center;
+            color: rgb(0, 0, 0);
+            font-size: 30px;
+            text-shadow: 3px 4px 5px rgb(21, 21, 66);
+        }
+
+        #imagen_perfil{
+            position: relative;
+            height: 200px;
+            width: 40%;
+            margin: 0 auto;
+            border-radius: 50%;
+            text-align: center;
+            align-content: center;
+            border:4px solid rgb(183, 240, 150);
+
+        }
+    </style>
+</head>
+<body>
+    <!--informacion que ve el usuario-->
+    <div class="contenedor_general" div>
+        <!-- contenedor padre-->
+        <div class="contenedor_hijo">
+            <!-- contenedor hijo imagen de sesion-->
+             <div id="imagen_perfil">imagen</div>
+             <h2 id="contenedor_texto" class="titulo_texto" >Iniciar Sesion</h2>
+        </div>
+
+        <div class="contenedor_hijo">
+            <!-- contenedor hijo datos de sesion-->
+             <h3 class="titulo_texto">Datos de sesion</h3>
+             <div>
+                <!-- usuario y clave-->
+                 <label>Usuario:</label>
+                 <input type="text" >
+                 <label>Clave:</label>
+                <input type="password">
+             </div>
+             <div>
+                <button>Iniciar</button>
+                <button>Regresar</button>
+                <h4>Olvido contraseña?</h4>
+             </div>
+        </div>
+    </classdiv>
+
+    
+</body>
+</html>
